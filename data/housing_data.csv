@@ -1,0 +1,26 @@
+city,location,total_sqft,bhk,bath,price
+Bengaluru,Electronic City,1056,2,2,39.07
+Bengaluru,Whitefield,1500,3,3,80.00
+Bengaluru,Indiranagar,1800,3,3,150.00
+Bengaluru,Marathahalli,1100,2,2,52.00
+Bengaluru,HSR Layout,1400,3,2,95.00
+Mumbai,Andheri West,1100,2,2,210.00
+Mumbai,Bandra West,1400,3,3,450.00
+Mumbai,Thane West,950,2,2,95.00
+Mumbai,Powai,1200,2,2,185.00
+Mumbai,Borivali,850,2,2,80.00
+Delhi,Dwarka,1250,3,2,110.00
+Delhi,Rohini,900,2,2,65.00
+Delhi,Vasant Kunj,1800,3,3,280.00
+Delhi,Lajpat Nagar,1350,3,2,190.00
+Noida,Sector 62,1150,2,2,55.00
+Noida,Sector 150,1650,3,3,92.00
+Noida,Sector 18,1400,3,2,110.00
+Hyderabad,Gachibowli,1400,3,2,85.00
+Hyderabad,HITEC City,1750,3,3,130.00
+Hyderabad,Kondapur,1300,2,2,75.00
+Chennai,Velachery,1200,2,2,68.00
+Chennai,OMR,1500,3,3,88.00
+Chandigarh,Sector 17,1600,3,3,125.00
+Dehradun,Rajpur Road,1800,3,3,90.00
+Indore,Vijay Nagar,1300,3,2,58.00
